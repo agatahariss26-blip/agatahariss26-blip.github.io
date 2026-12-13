@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Медицинская косметология — клиника врачебной косметологии в Москве</title>
+<meta name="description" content="Медицинская косметология под контролем врача-дерматовенеролога. Лицензированная клиника, оборудование по приказу Минздрава №381н, стерильность подтверждена санитарно-эпидемиологическим заключением.">
+<style>
+  :root{
+    --ink:#22302e;
+    --ink-soft:#51615e;
+    --teal:#0e6f6a;
+    --teal-deep:#0a4f4b;
+    --mint:#e6f1ee;
+    --cream:#faf7f2;
+    --line:#e3ded3;
+    --rose:#e8a48e;
+    --rose-deep:#c97d66;
+    --white:#ffffff;
+    --shadow:0 10px 30px rgba(16,50,46,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  a{color:var(--teal)}
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,247,242,.92);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-in{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1120px;margin:0 auto;gap:16px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:Georgia,serif;font-size:19px;color:var(--ink);text-decoration:none}
+  .logo-mark{
+    width:36px;height:36px;border-radius:50%;flex:none;
+    background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:18px;font-weight:700;
+  }
+  .logo small{display:block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+  nav{display:flex;gap:22px}
+  nav a{text-decoration:none;color:var(--ink-soft);font-size:14px}
+  nav a:hover{color:var(--teal)}
+  .btn{
+    display:inline-block;padding:12px 22px;border-radius:40px;font-weight:600;font-size:15px;
+    text-decoration:none;cursor:pointer;border:none;transition:transform .12s,box-shadow .12s,background .12s;text-align:center;
+  }
+  .btn-primary{background:var(--teal);color:#fff}
+  .btn-primary:hover{background:var(--teal-deep);transform:translateY(-1px);box-shadow:0 8px 20px rgba(14,111,106,.28)}
+  .btn-ghost{background:transparent;color:var(--teal);border:1.5px solid var(--teal)}
+  .btn-ghost:hover{background:var(--mint)}
+  .header-cta{white-space:nowrap}
+  @media(max-width:820px){
+    nav{display:none}
+  }
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;padding:70px 0 0}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-bottom:70px}
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:30px;
+    background:var(--mint);color:var(--teal-deep);font-size:13px;font-weight:600;margin-bottom:20px;
+  }
+  .hero-badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal);flex:none}
+  .hero h1{font-size:46px;line-height:1.12;letter-spacing:-.01em;margin-bottom:22px}
+  .hero h1 .accent{color:var(--teal)}
+  .hero-sub{font-size:18px;color:var(--ink-soft);max-width:52ch;margin-bottom:30px}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+  .hero-trust{display:flex;gap:26px;flex-wrap:wrap}
+  .trust-point{font-size:13px;color:var(--ink-soft);display:flex;align-items:center;gap:8px;line-height:1.4}
+  .trust-point b{color:var(--ink)}
+  .trust-point svg{flex:none}
+
+  .hero-card{
+    background:var(--white);border:1px solid var(--line);border-radius:22px;
+    padding:26px;box-shadow:var(--shadow);position:relative;
+  }
+  .hero-card .med-tag{position:absolute;top:-14px;left:26px;background:var(--rose);color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:20px;letter-spacing:.02em}
+  .med-passport h3{font-size:20px;margin-bottom:4px}
+  .med-passport>p{font-size:13.5px;color:var(--ink-soft);margin-bottom:16px}
+  .pass-row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .pass-row:last-child{border-bottom:none}
+  .pass-row .k{color:var(--ink-soft)}
+  .pass-row .v{font-weight:600;text-align:right;color:var(--teal-deep)}
+  .pass-badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--teal-deep);background:var(--mint);padding:4px 10px;border-radius:20px;font-weight:600}
+
+  @media(max-width:860px){
+    .hero .wrap{grid-template-columns:1fr;gap:40px;padding-bottom:56px}
+    .hero h1{font-size:36px}
+    .hero-card{margin-top:8px}
+  }
+
+  /* Section base */
+  section{padding:72px 0}
+  .section-label{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:700;margin-bottom:14px}
+  .section-title{font-size:34px;line-height:1.2;margin-bottom:16px}
+  .section-lead{color:var(--ink-soft);font-size:16.5px;max-width:64ch;margin-bottom:36px}
+  @media(max-width:600px){.section-title{font-size:28px}}
+
+  /* Trust strip */
+  .trust-strip{background:var(--teal);color:#fff;padding:38px 0}
+  .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+  .t-item{display:flex;flex-direction:column;gap:6px}
+  .t-num{font-family:Georgia,serif;font-size:34px;font-weight:700;color:#fff}
+  .t-label{font-size:13.5px;opacity:.9;line-height:1.4}
+  .t-item small{opacity:.75}
+  @media(max-width:760px){.trust-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:420px){.trust-grid{grid-template-columns:1fr}}
+
+  /* Services */
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .service-card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .15s,box-shadow .15s}
+  .service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .service-ico{width:46px;height:46px;border-radius:13px;background:var(--mint);color:var(--teal);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .service-card h3{font-size:18px;margin-bottom:9px}
+  .service-card p{font-size:14px;color:var(--ink-soft);margin-bottom:16px}
+  .service-card .med-note{font-size:12.5px;color:var(--teal-deep);font-weight:600;display:flex;gap:7px;align-items:flex-start}
+  @media(max-width:860px){.services-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.services-grid{grid-template-columns:1fr}}
+
+  /* Why medical */
+  .why{background:var(--mint)}
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .why-items{display:flex;flex-direction:column;gap:0}
+  .why-item{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid rgba(14,111,106,.18)}
+  .why-item:last-child{border-bottom:none}
+  .why-num{font-family:Georgia,serif;color:var(--rose-deep);font-size:26px;font-weight:700;flex:none;width:40px}
+  .why-item h3{font-size:17px;margin-bottom:4px}
+  .why-item p{font-size:14px;color:var(--ink-soft)}
+  .why-side .licence{background:var(--white);border-radius:18px;padding:26px;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .why-side .licence h3{font-size:19px;margin-bottom:12px}
+  .why-side .licence li{list-style:none;padding:9px 0 9px 26px;position:relative;font-size:14px;color:var(--ink-soft);border-bottom:1px dashed var(--line)}
+  .why-side .licence li:last-child{border-bottom:none}
+  .why-side .licence li::before{content:"";position:absolute;left:4px;top:15px;width:10px;height:10px;border-radius:50%;background:var(--teal)}
+  @media(max-width:820px){.why-grid{grid-template-columns:1fr}}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:1fr;gap:0;max-width:760px;margin:0 auto}
+  .step{display:grid;grid-template-columns:48px 1fr;gap:20px;padding-bottom:26px;position:relative}
+  .step::before{content:"";position:absolute;left:23px;top:38px;bottom:-2px;width:2px;background:var(--line)}
+  .step:last-child::before{display:none}
+  .step-dot{width:48px;height:48px;border-radius:50%;background:var(--white);border:2px solid var(--teal);color:var(--teal);display:flex;align-items:center;justify-content:center;font-weight:700;font-family:Georgia,serif;font-size:18px;z-index:1}
+  .step h3{font-size:19px;margin-bottom:6px}
+  .step p{font-size:14.5px;color:var(--ink-soft);max-width:56ch}
+  .step center{display:block}
+
+  /* Team */
+  .team-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .team-card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;gap:20px;align-items:flex-start}
+  .avatar{width:60px;height:60px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:22px;flex:none}
+  .team-card h3{font-size:18px;margin-bottom:3px}
+  .team-card .role{font-size:13px;color:var(--teal);font-weight:700;margin-bottom:8px}
+  .team-card p{font-size:13.5px;color:var(--ink-soft)}
+  @media(max-width:700px){.team-grid{grid-template-columns:1fr}}
+
+  /* Prices */
+  .price-wrap{max-width:720px;margin:0 auto}
+  .price-row{display:grid;grid-template-columns:1fr auto auto;gap:18px;align-items:center;padding:17px 6px;border-bottom:1px solid var(--line);font-size:15px}
+  .price-row .from{color:var(--ink-soft);font-size:13px}
+  .price-row .price{font-weight:700;color:var(--teal-deep);white-space:nowrap}
+  .price-note{margin-top:20px;font-size:13px;color:var(--ink-soft);text-align:center}
+
+  /* Testimonials */
+  .reviews{background:var(--cream)}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .rev-card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:14px}
+  .rev-stars{color:var(--rose-deep);letter-spacing:2px}
+  .rev-card p{font-size:14px;color:var(--ink-soft);font-style:italic;flex:1}
+  .rev-author{display:flex;align-items:center;gap:12px}
+  .rev-ava{width:40px;height:40px;border-radius:50%;background:var(--mint);color:var(--teal);display:flex;align-items:center;justify-content:center;font-weight:700;font-family:Georgia,serif}
+  .rev-author .n{font-weight:700;font-size:14px}
+  .rev-author .s{font-size:12.5px;color:var(--ink-soft)}
+  .review-demo{font-size:12px;color:var(--rose-deep);font-weight:600}
+  @media(max-width:820px){.rev-grid{grid-template-columns:1fr}}
+
+  /* CTA form */
+  .cta{background:var(--teal);color:#fff}
+  .cta .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+  .cta h2{color:#fff;font-size:34px;margin-bottom:16px;line-height:1.2}
+  .cta p{color:rgba(255,255,255,.88);font-size:16px;margin-bottom:8px}
+  .cta ul{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:11px}
+  .cta li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:#fff}
+  .cta li::before{content:"✓";color:#fff;background:rgba(255,255,255,.16);width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex:none;margin-top:1px}
+  .form-card{background:#fff;color:var(--ink);border-radius:20px;padding:30px;box-shadow:0 18px 40px rgba(0,0,0,.18);max-width:440px}
+  .form-card h3{font-size:21px;margin-bottom:6px}
+  .form-card .sub{font-size:14px;color:var(--ink-soft);margin-bottom:20px}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:13px;font-weight:600;margin-bottom:6px;color:var(--ink)}
+  .field input,.field select{
+    width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:15px;font-family:inherit;background:var(--cream);
+  }
+  .field input:focus,.field select:focus{outline:none;border-color:var(--teal);background:#fff}
+  .form-card .btn{width:100%;margin-top:6px}
+  .form-ok{display:none;background:var(--mint);border:1px solid var(--teal);color:var(--teal-deep);padding:14px;border-radius:12px;font-size:14px;margin-top:14px;font-weight:600}
+  .form-note{font-size:12px;color:var(--ink-soft);text-align:center;margin-top:14px}
+  @media(max-width:820px){.cta .wrap{grid-template-columns:1fr}.form-card{max-width:none}}
+
+  /* Footer */
+  footer{background:var(--ink);color:rgba(255,255,255,.8);padding:48px 0 30px;font-size:14px}
+  .foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px;margin-bottom:30px}
+  footer h4{color:#fff;font-size:14px;margin-bottom:14px;letter-spacing:.04em}
+  footer a{color:rgba(255,255,255,.75);text-decoration:none}
+  footer a:hover{color:#fff}
+  footer li{list-style:none;margin-bottom:9px}
+  .foot-disclaimer{border-top:1px solid rgba(255,255,255,.15);padding-top:22px;font-size:12.5px;color:rgba(255,255,255,.6);line-height:1.7}
+  .foot-req{font-size:12.5px;color:rgba(255,255,255,.6);margin-top:8px;line-height:1.7}
+  @media(max-width:700px){.foot-grid{grid-template-columns:1fr}}
+
+  .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="#top">
+      <span class="logo-mark">МК</span>
+      <span>Медицинская косметология<small>клиника врачебной косметологии</small></span>
+    </a>
+    <nav>
+      <a href="#services">Услуги</a>
+      <a href="#approach">Медицинский подход</a>
+      <a href="#doctor">Врач</a>
+      <a href="#price">Цены</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="#contact">Записаться</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="hero-badge">Лицензированная клиника · стационар не требуется · малая травматичность</span>
+        <h1>Медицинская косметология <span class="accent">под контролем врача</span>-дерматовенеролога</h1>
+        <p class="hero-sub">Инъекционные и аппаратные процедуры, уход за кожей и коррекция возрастных изменений — в условиях, которые соответствуют стандарту оснащения Минздрава и подтверждены санитарно-эпидемиологическим заключением.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#contact">Записаться на консультацию</a>
+          <a class="btn btn-ghost" href="#price">Посмотреть услуги и цены</a>
+        </div>
+        <div class="hero-trust">
+          <span class="trust-point"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V5l8-3z" stroke="#0e6f6a" stroke-width="1.6" fill="none"/><path d="M9 12l2 2 4-4" stroke="#0e6f6a" stroke-width="1.8"/></svg>Медицинская лицензия</span>
+          <span class="trust-point"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="10" r="5" stroke="#0e6f6a" stroke-width="1.6"/><path d="M12 15v5m0-5l3 3m-3-3l-3 3" stroke="#0e6f6a" stroke-width="1.6"/></svg>Врач с клиническим опытом</span>
+          <span class="trust-point"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 6a8 8 0 0116 0v1H4V6zM5 7v10M19 7v10" stroke="#0e6f6a" stroke-width="1.6"/><circle cx="7" cy="15" r="1.4" fill="#0e6f6a"/><circle cx="12" cy="15" r="1.4" fill="#0e6f6a"/><circle cx="17" cy="15" r="1.4" fill="#0e6f6a"/></svg>Оборудование из реестра Росздравнадзора</span>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <span class="med-tag">Медицинский стандарт</span>
+        <div class="med-passport">
+          <h3>Паспорт клиники</h3>
+          <p>Что проверяют перед тем, как назвать процедуру медицинской</p>
+          <div class="pass-row"><span class="k">Лицензия на медицинскую деятельность</span><span class="v">бессрочная</span></div>
+          <div class="pass-row"><span class="k">Основание лицензии</span><span class="v">ФЗ-99 + прил. ПП №852</span></div>
+          <div class="pass-row"><span class="k">Оснащение кабинета</span><span class="v">приказ Минздрава №381н</span></div>
+          <div class="pass-row"><span class="k">Санитарные требования</span><span class="v">СЭЗ Роспотребнадзора</span></div>
+          <div class="pass-row"><span class="k">Реестры</span><span class="v"><span class="pass-badge">ФРМО</span> <span class="pass-badge">ФРМР</span> <span class="pass-badge">ЕГИСЗ</span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <div class="trust-strip">
+    <div class="wrap trust-grid">
+      <div class="t-item"><span class="t-num">Лицензия</span><span class="t-label">медицинская, бессрочная — работает не на «красивую картинку», а на безопасность</span></div>
+      <div class="t-item"><span class="t-num">100%</span><span class="t-label">процедур назначаются после очной консультации врача</span></div>
+      <div class="t-item"><span class="t-num">№381н</span><span class="t-label">оборудование по стандарту оснащения Минздрава</span></div>
+      <div class="t-item"><span class="t-num">Индивидуально</span><span class="t-label">программа ухода и противопоказания обсуждаются до процедуры</span></div>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-label">Услуги</div>
+      <h2 class="section-title">Процедуры, которые назначает врач, а не «менеджер по красоте»</h2>
+      <p class="section-lead">Каждое направление выполняется после осмотра: врач уточняет показания, исключает противопоказания и составляюет персональный план. Перед процедурой — стандартные требования к допуску и уходу.</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3l9 5-9 5-9-5 9-5z" stroke="#0e6f6a" stroke-width="1.6"/><path d="M3 13l9 5 9-5" stroke="#0e6f6a" stroke-width="1.6"/></svg></div>
+          <h3>Инъекционная косметология</h3>
+          <p>Ботулинотерапия, филлеры, мезотерапия, биоревитализация — подготовка и послепроцедурный уход под контролем врача.</p>
+          <span class="med-note">Только врач-дерматовенеролог</span>
+        </div>
+        <div class="service-card">
+          <div class="service-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="3" stroke="#0e6f6a" stroke-width="1.6"/><path d="M9 12l2 2 4-5" stroke="#0e6f6a" stroke-width="1.6"/></svg></div>
+          <h3>Аппаратная косметология</h3>
+          <p>Лазерные, ультразвуковые и RF-методики на оборудовании, которое внесено в реестр медицинских изделий.</p>
+          <span class="med-note">Оборудование по приказу №381н</span>
+        </div>
+        <div class="service-card">
+          <div class="service-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 8a8 8 0 0116 0v8a4 4 0 01-4 4h-2a2 2 0 01-2-2v-2h-4v2a2 2 0 01-2 2H6a4 4 0 01-4-4V8z" stroke="#0e6f6a" stroke-width="1.6"/></svg></div>
+          <h3>Уходовые программы</h3>
+          <p>Глубокое очищение, пилинги, увлажнение и восстановление кожи — комплекс подбирается по типу и состоянию кожи.</p>
+          <span class="med-note">По назначению врача</span>
+        </div>
+        <div class="service-card">
+          <div class="service-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="#0e6f6a" stroke-width="1.6"/><path d="M8 12l2.5 2.5L16 9.5" stroke="#0e6f6a" stroke-width="1.6"/></svg></div>
+          <h3>Мезотерапия и биоревитализация</h3>
+          <p>Восполнение влаги, коррекция тонуса и мелких возрастных изменений с индивидуальным подбором коктейля.</p>
+          <span class="med-note">Противопоказания оцениваются на консультации</span>
+        </div>
+        <div class="service-card">
+          <div class="service-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.6-9-9a5.5 5.5 0 019-4 5.5 5.5 0 019 4c-2 4.4-9 9-9 9z" stroke="#0e6f6a" stroke-width="1.6"/></svg></div>
+          <h3>Коррекция возрастных изменений</h3>
+          <p>Морщины, брыли, мимические складки — методы и объёмы подбирает врач по результатам осмотра мышц и кожи.</p>
+          <span class="med-note">Индивидуальная программа</span>
+        </div>
+        <div class="service-card">
+          <div class="service-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 3v6m12-6v6M6 9h12M5 9a3 3 0 003 3v9M9 21h6M12 12v9" stroke="#0e6f6a" stroke-width="1.6"/></svg></div>
+          <h3>Консультация и диагностика кожи</h3>
+          <p>Первичная консультация врача-косметолога: оценка состояния кожи, план процедур и рекомендации по уходу.</p>
+          <span class="med-note">Безопасный старт — с осмотра</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why medical -->
+  <section class="why" id="approach">
+    <div class="wrap why-grid">
+      <div>
+        <div class="section-label">Медицинский подход</div>
+        <h2 class="section-title">Почему косметология в нашей клинике — медицинская</h2>
+        <div class="why-items">
+          <div class="why-item">
+            <div class="why-num">01</div>
+            <div><h3>Врач решает — клиент получает</h3><p>Каждую процедуру назначает и выполняет врач-косметолог с высшим медицинским образованием, ординатурой по дерматовенерологии и профильной переподготовкой.</p></div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">02</div>
+            <div><h3>Лицензия — не формальность</h3><p>Деятельность ведётся по бессрочной медицинской лицензии. Это значит контроль стерильности, оборудования и квалификации, а не только «баночки на полке».</p></div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">03</div>
+            <div><h3>Оборудование из реестра</h3><p>Каждая единица аппаратов внесена в государственный реестр медицинских изделий и соответствует стандарту оснащения Минздрава.</p></div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">04</div>
+            <div><h3>Противопоказания — до того, а не после</h3><p>Перед процедурой врач исключает факторы риска и объясняет ограничения. Безопасность важнее быстрого результата.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="why-side">
+        <div class="licence">
+          <h3>Вы в безопасности — по документам</h3>
+          <ul>
+            <li>Медицинская лицензия в соответствии с ФЗ №99-ФЗ</li>
+            <li>Санитарно-эпидемиологическое заключение Роспотребнадзора</li>
+            <li>Оснащение по приказу Минздрава №381н</li>
+            <li>Организация внесена в ФРМО, врачи — в ФРМР (ЕГИСЗ)</li>
+            <li>Договор на вывоз медицинских отходов</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section>
+    <div class="wrap">
+      <div class="section-label" style="text-align:center">Как проходит приём</div>
+      <h2 class="section-title" style="text-align:center">От консультации до результата</h2>
+      <div class="steps" style="margin-top:40px">
+        <div class="step">
+          <div class="step-dot">1</div>
+          <div><h3>Консультация врача</h3><p>Осмотр кожи, сбор анамнеза, уточнение противопоказаний и обсуждение ожиданий — до 40 минут, ничего не упускаем.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-dot">2</div>
+          <div><h3>Персональный план</h3><p>Врач подбирает методику, объём и последовательность процедур под ваш тип кожи и образ жизни.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-dot">3</div>
+          <div><h3>Процедура в лицензированном кабинете</h3><p>Используются одноразовые расходники и зарегистрированное оборудование, соблюдается стерильность.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-dot">4</div>
+          <div><h3>Уход и наблюдение</h3><p>Получаете рекомендации по восстановлению и повторному визиту. Врач контролирует результат.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctor -->
+  <section class="why" id="doctor">
+    <div class="wrap">
+      <div class="section-label">команда</div>
+      <h2 class="section-title">Врачи, которым доверяют лицо</h2>
+      <p class="section-lead">В клинике работают медики с высшим образованием и подтверждённой квалификацией. Сведения о врачах внесены в ФРМР — это можно проверить в документах клиники.</p>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="avatar">ВК</div>
+          <div>
+            <h3>Врач-косметолог</h3>
+            <div class="role">Дерматовенерология · Косметология</div>
+            <p>Ординатура по специальности «Дерматовенерология», профессиональная переподготовка по косметологии, стаж работы по специальности. Проводит инъекционные и аппаратные процедуры, составляет программы ухода.</p>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="avatar">МС</div>
+          <div>
+            <h3>Медицинская сестра</h3>
+            <div class="role">Сестринское дело в косметологии</div>
+            <p>Среднее профессиональное образование и переподготовка по направлению «Сестринское дело в косметологии». Готовит кабинет и сопровождает процедуры.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prices -->
+  <section id="price">
+    <div class="wrap price-wrap">
+      <div class="section-label" style="text-align:center">Цены</div>
+      <h2 class="section-title" style="text-align:center">Прозрачный прайс</h2>
+      <p class="section-lead" style="text-align:center;margin-left:auto;margin-right:auto">Стоимость уточняется на консультации после подбора программы. Ниже — ориентировочные диапазоны по направлениям.</p>
+      <div class="price-row"><span>Консультация врача-косметолога</span><span class="from">&nbsp;</span><span class="price">по прайсу</span></div>
+      <div class="price-row"><span>Инъекционная косметология (1 зона)</span><span class="from">ориентир</span><span class="price">от 4 500 ₽</span></div>
+      <div class="price-row"><span>Аппаратные методики</span><span class="from">ориентир</span><span class="price">от 2 800 ₽</span></div>
+      <div class="price-row"><span>Уходовая программа</span><span class="from">ориентир</span><span class="price">от 2 200 ₽</span></div>
+      <div class="price-row"><span>Мезотерапия / биоревитализация</span><span class="from">ориентир</span><span class="price">от 3 900 ₽</span></div>
+      <p class="price-note">Точная стоимость формируется врачом после осмотра. Оплата — наличными или картой; выдаётся чек.</p>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="reviews">
+    <div class="wrap">
+      <div class="section-label">Отзывы</div>
+      <h2 class="section-title">Что говорят пациенты</h2>
+      <p class="section-lead">Здесь скоро появятся настоящие отзывы первых пациентов. Ниже — пример, как мы их оформляем.</p>
+      <div class="rev-grid">
+        <div class="rev-card">
+          <div class="rev-stars">★★★★★</div>
+          <p>Пришла на консультацию за биоревитализацией — врач сначала осмотрел кожу, спросил про противопоказания и только потом предложил план. Подход очень серьёзный, без навязчивых продаж.</p>
+          <div class="rev-author"><div class="rev-ava">А</div><div><div class="n">Анна</div><div class="s">процедура увлажнения</div></div></div>
+          <div class="review-demo">Демо-пример оформления</div>
+        </div>
+      </div>
+      <p style="margin-top:18px;font-size:13.5px;color:var(--ink-soft)">Согласие на публикацию отзывов и их проверка — перед размещением.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <div class="wrap">
+      <div>
+        <div class="section-label" style="color:var(--mint)">запись</div>
+        <h2>Запишитесь на консультацию к врачу</h2>
+        <p>Бесплатная первичная консультация и осмотр — с него начинается любой план. Оставьте контакты — администратор свяжется и подберёт удобное время.</p>
+        <ul>
+          <li>Осмотр и обсуждение противопоказаний до процедуры</li>
+          <li>Честный расчёт: скажем, что реально сделать, а что нет</li>
+          <li>Приём по времени, без очередей</li>
+        </ul>
+      </div>
+      <div>
+        <form class="form-card" id="bookingForm" novalidate>
+          <h3>Запись на консультацию</h3>
+          <p class="sub">Администратор позвонит в течение получаса в рабочее время.</p>
+          <div class="field">
+            <label for="fname">Имя</label>
+            <input id="fname" name="name" type="text" placeholder="Как к вам обращаться" required>
+          </div>
+          <div class="field">
+            <label for="fphone">Телефон</label>
+            <input id="fphone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" required>
+          </div>
+          <div class="field">
+            <label for="fservice">Интересующая услуга</label>
+            <select id="fservice" name="service">
+              <option value="">Выберите направление</option>
+              <option>Инъекционная косметология</option>
+              <option>Аппаратная косметология</option>
+              <option>Уходовые программы</option>
+              <option>Мезотерапия / биоревитализация</option>
+              <option>Затрудняюсь ответить — нужна консультация</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit">Отправить заявку</button>
+          <div class="form-ok" id="formOk" role="status">Спасибо! Форма демонстрационная — в рабочей версии заявка уйдёт администратору. Позвоните нам, чтобы записаться прямо сейчас.</div>
+          <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Медицинская косметология</h4>
+        <p style="font-size:14px">Клиника врачебной косметологии. Работаем по медицинской лицензии — безопасность важнее обещаний.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <li>Москва, [адрес салона]</li>
+        <li>+7 (000) 000-00-00</li>
+        <li>10:00 – 21:00, без выходных</li>
+        <li>Запись по телефону и через форму</li>
+      </div>
+      <div>
+        <h4>Реквизиты</h4>
+        <li>ООО «Медицинская косметология»</li>
+        <li>ОГРН / ИНН — по данным ЕГРЮЛ</li>
+        <li>Лицензия № Л041-... / по данным реестра</li>
+      </div>
+    </div>
+    <div class="foot-disclaimer">
+      <strong style="color:#fff">Важно о противопоказаниях.</strong> Косметологические услуги медицинского профиля имеют противопоказания. Необходима консультация специалиста. Информация на сайте носит справочный характер и не заменяет очный приём врача. Перед любыми процедурами требуется осмотр и согласие. Реклама размещается в соответствии с Федеральным законом №38-ФЗ «О рекламе» и сопровождается предупреждением о противопоказаниях.
+    </div>
+    <div class="foot-req">© ООО «Медицинская косметология». Лендинг представлен в учебных целях как описание цифрового канала продвижения хозяйствующего субъекта.</div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var form = document.getElementById('bookingForm');
+    var ok = document.getElementById('formOk');
+    var fname = document.getElementById('fname');
+    var fphone = document.getElementById('fphone');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      ok.style.display = 'none';
+      var valid = true;
+      if(!fname.value.trim()){ valid = false; }
+      if(!/^[+()\d\s-]{10,}$/.test(fphone.value.trim())){ valid = false; }
+      if(!valid){
+        if(!fname.value.trim()){ fname.style.borderColor = '#c97d66'; }
+        if(!/^[+()\d\s-]{10,}$/.test(fphone.value.trim())){ fphone.style.borderColor = '#c97d66'; }
+      } else {
+        ok.style.display = 'block';
+        form.reset();
+        fname.style.borderColor = '';
+        fphone.style.borderColor = '';
+      }
+    });
+    fname.addEventListener('input', function(){ fname.style.borderColor = ''; });
+    fphone.addEventListener('input', function(){ fphone.style.borderColor = ''; });
+  })();
+</script>
+</body>
+</html>
